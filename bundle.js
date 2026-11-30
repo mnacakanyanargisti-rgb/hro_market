@@ -306,7 +306,7 @@ function App() {
           "x-source-line": "12",
           "x-source-editable": "true",
           children: "041-197-196"
-        }, void 0, false), " \xB7 Taaron"]
+        }, void 0, false)]
       }, void 0, true, {
         fileName: _jsxFileName,
         lineNumber: 50,
@@ -1135,7 +1135,7 @@ function App() {
             "x-component": "span",
             "x-id": "App_55_264",
             "x-dynamic": "false",
-            children: "Taaron \xB7 Hro Market"
+            children: "Hro Market"
           }, void 0, false, {
             fileName: _jsxFileName,
             lineNumber: 55,
