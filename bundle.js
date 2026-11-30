@@ -48,7 +48,7 @@ const API = `${"https://hro-fresh.preview.emergentagent.com"}/api`;
 const storePhoto = "assets/046b175ac0a4125c_image.png";
 const exteriorPhoto = "assets/8262df9deb1869f4_image.png";
 const facebook = "https://www.facebook.com/share/1CRogRgYxQ/";
-const phone = "+37477705739";
+const phone = "+37441197196";
 const localizedName = (item, lang) => {
   if (lang === "hy") return item.name;
   const readable = item.id.split("-").map(part => part.charAt(0).toUpperCase() + part.slice(1)).join(" ");
@@ -80,7 +80,7 @@ const copy = {
     send: "Ուղարկել պատվերը",
     back: "Շարունակել գնումները",
     success: "Պատվերը ստացվեց",
-    successSub: "Շնորհակալություն։ Շուտով կապ կհաստատի Տաարոնը։",
+    successSub: "Շնորհակալություն։ Շուտով կապ կհաստատենք ձեզ հետ։",
     about: "Մեր խանութը",
     aboutSub: "Մոտիկ, թարմ ու հոգատար՝ Ջերմուկի համար",
     viewMap: "Բացել քարտեզը",
@@ -113,7 +113,7 @@ const copy = {
     send: "Send order",
     back: "Continue shopping",
     success: "Order received",
-    successSub: "Thank you. Taaron will contact you shortly.",
+    successSub: "Thank you. We will contact you shortly.",
     about: "Our store",
     aboutSub: "Close, fresh and caring — for Jermuk",
     viewMap: "Open map",
@@ -146,7 +146,7 @@ const copy = {
     send: "Отправить заказ",
     back: "Продолжить покупки",
     success: "Заказ принят",
-    successSub: "Спасибо. Тарон скоро свяжется с вами.",
+    successSub: "Спасибо. Мы скоро свяжемся с вами.",
     about: "Наш магазин",
     aboutSub: "Рядом, свежо и с заботой — для Джермука",
     viewMap: "Открыть карту",
@@ -197,7 +197,7 @@ function App() {
       "", `Ընդհանուր (հայտնի գներով)՝ ${total.toLocaleString("en-US")} ֏`,
       `Անուն՝ ${form.customer_name}`, `Հեռախոս՝ ${form.phone}`, `Առաքման հասցե՝ ${form.address}`,
       form.note ? `Նշում՝ ${form.note}` : "", "Խնդրում եմ հաստատել առկայությունն ու վերջնական գումարը։"].filter(Boolean).join("\n");
-    const url = `https://wa.me/37477705739?text=${encodeURIComponent(message)}`;
+    const url = `https://wa.me/37441197196?text=${encodeURIComponent(message)}`;
     const popup = window.open(url, "_blank", "noopener,noreferrer");
     if (!popup) window.location.href = url;
   };
@@ -305,7 +305,7 @@ function App() {
           "x-source-file-abs": "/app/frontend/src/App.js",
           "x-source-line": "12",
           "x-source-editable": "true",
-          children: phone
+          children: "041-197-196"
         }, void 0, false), " \xB7 Taaron"]
       }, void 0, true, {
         fileName: _jsxFileName,
@@ -1123,7 +1123,7 @@ function App() {
             "x-source-file-abs": "/app/frontend/src/App.js",
             "x-source-line": "12",
             "x-source-editable": "true",
-            children: phone
+            children: "041-197-196"
           }, void 0, false, {
             fileName: _jsxFileName,
             lineNumber: 55,
@@ -1842,13 +1842,13 @@ function App() {
               fileName: _jsxFileName,
               lineNumber: 61,
               columnNumber: 296
-            }, this), " ", phone]
+            }, this), " ", "041-197-196"]
           }, void 0, true, {
             fileName: _jsxFileName,
             lineNumber: 61,
             columnNumber: 239
           }, this), /*#__PURE__*/(0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_18__.jsxDEV)("a", {
-            href: `https://wa.me/37477705739`,
+            href: `https://wa.me/37441197196`,
             target: "_blank",
             rel: "noreferrer",
             "data-testid": "footer-whatsapp-link",
@@ -1876,7 +1876,7 @@ function App() {
             lineNumber: 61,
             columnNumber: 327
           }, this), /*#__PURE__*/(0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_18__.jsxDEV)("a", {
-            href: `viber://chat?number=%2B37477705739`,
+            href: `viber://chat?number=%2B37441197196`,
             "data-testid": "footer-viber-link",
             "x-file-name": "App",
             "x-line-number": "61",
@@ -2762,7 +2762,7 @@ function App() {
                   "x-source-file-abs": "/app/frontend/src/App.js",
                   "x-source-line": "12",
                   "x-source-editable": "true",
-                  children: phone
+                  children: "041-197-196"
                 }, void 0, false)]
               }, void 0, true, {
                 fileName: _jsxFileName,
