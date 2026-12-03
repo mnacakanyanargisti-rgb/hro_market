@@ -731,7 +731,7 @@ function App() {
               "x-component": "span",
               "x-id": "App_53_477",
               "x-dynamic": "false",
-              children: "T"
+              children: "H"
             }, void 0, false, {
               fileName: _jsxFileName,
               lineNumber: 53,
@@ -743,7 +743,7 @@ function App() {
               "x-component": "span",
               "x-id": "App_53_515",
               "x-dynamic": "false",
-              children: ["\u054F\u0561\u0561\u0580\u0578\u0576 \xB7 Hro Market", /*#__PURE__*/(0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_18__.jsxDEV)("br", {
+              children: ["Hro Market", /*#__PURE__*/(0,react_jsx_dev_runtime__WEBPACK_IMPORTED_MODULE_18__.jsxDEV)("br", {
                 "x-file-name": "App",
                 "x-line-number": "53",
                 "x-column": "540",
